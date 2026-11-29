@@ -2146,11 +2146,11 @@ async function setArtisanStatus(id, status) {
 
 
 const TEAM = [
-    { name: 'Pema R Deolkar', role: 'Fullstack' },
-    { name: 'Dechen Dorji', role: 'Backend' },
-    { name: 'Jetsuen Thinley', role: 'Database' },
-    { name: 'Yosel Rai', role: 'Frontend' },
-    { name: 'Kinlay Gyeltshen', role: 'Deployment' },
+    { name: 'Pema R Deolkar',   role: 'Fullstack',  photo: '/team/pema_rd.jpeg' },
+    { name: 'Dechen Dorji',     role: 'Deployment',    photo: '/team/dechen_d.jpeg' },
+    { name: 'Jetsuen Thinley',  role: 'Database',   photo: '/team/jetsuen_t.jpeg' },
+    { name: 'Yosel Rai',        role: 'Backend',   photo: '/team/yosel_r.jpeg' },
+    { name: 'Kinlay Gyeltshen', role: 'Frontend', photo: '/team/kinlay_g.jpeg' },
 ];
 
 function showAbout() {
